@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: black;
+}
+.container{
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.container img{
+  max-width: 100%;
+  max-height: 100%;
+  display: block;
+}
+.solar-system {
+  position:absolute;
+  width: 500px;
+  height:500px;
+
+}
+
+.sun {
+  position: absolute;
+  top: 50%;
+  left: 50%;  
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: yellow;
+  transform: translate(-50%,-50%);
+}
+
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 1px dashed rgba(255,255,255,0.3);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: spin 10s linear infinite;
+}
+
+
+}
+
+.planet {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 15px;
+  height: 15px;
+  border-radius: 100%;
+  background: red;
+  transform: translate(-50%,-50%);
+}
+
+
+.orbit1 { 
+  width: 100px; 
+  height: 100px; 
+  animation-duration: 4s; 
+}
+
+.mercury {
+  position: absolute;
+   width: 8px;
+   height: 8px; 
+   background: gray; 
+   transform: translate(-60%);
+   animation-duration: 5s; 
+  }
+
+.orbit2 {
+   width: 160px;
+   height: 160px; 
+   animation-duration: 6s; 
+  }
+.venus { 
+  width: 12px; 
+  height: 12px; 
+  background: orange;
+  left: 100%;
+   }
+
+.orbit3 { 
+  width: 220px;
+   height: 220px; 
+   animation-duration: 12s ;
+   }
+.earth { 
+  width: 16px;
+   height: 16px;
+    background: blue; 
+    left: 100%;
+   }
+
+.orbit4 { 
+  width: 280px; 
+  height: 280px;
+   animation-duration: 15s;
+   }
+.mars { 
+  width: 12px; 
+  height: 12px;
+   background: red; 
+   left: 100%; 
+  }
+
+
+@keyframes spin {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
